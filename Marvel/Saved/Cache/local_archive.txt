@@ -1,0 +1,17 @@
+{
+    "login_history_player_name": {
+        "history_player_name_list": [],
+        "is_need_history_player_name": false
+    },
+    "last_updated": {
+        "date": "2026-05-30 14:12:15",
+        "timestamp": 1780161135.6160834
+    },
+    "activity198_last_record_progress_1780056000": {
+        "958720669": {
+            "reach_reward_num": 0,
+            "percent": 0.0,
+            "claimable_count": 0
+        }
+    }
+}
